@@ -14,7 +14,7 @@ def load_corridor_data():
         cal = pd.read_csv("calendar_events.csv")
         logs.append(f"✅ Loaded real calendar_events.csv ({len(cal)} days)")
     else:
-        cal = pd.DataFrame({"date": ["2025-05-01"], "public_holiday":, "event_flag":, "roadwork_flag": [0]})
+       cal = pd.DataFrame({"date": ["2025-05-01"], "public_holiday":0, "event_flag":0, "roadwork_flag": [0]})
 
     if os.path.exists("weather_observations.csv"):
         w = pd.read_csv("weather_observations.csv")
